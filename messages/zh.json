@@ -202,6 +202,14 @@
   "toolPages": {
     "openTool": "打开工具",
     "fullGuide": "查看完整英文指南",
+    "nav": {
+      "unixTimestampConverter": "Unix 时间戳转换",
+      "timestampToDate": "时间戳转日期",
+      "millisecondsToDate": "毫秒转时间",
+      "timezoneConverter": "时区转换",
+      "currentUnixTimestamp": "当前时间戳",
+      "timeUnitConverter": "时间单位换算"
+    },
     "unixTimestampConverter": {
       "title": "Unix Timestamp Converter（在线）– 免费时间戳转换工具",
       "subtitle": "在浏览器中即时将 Unix 时间戳转换为人类可读日期，或反向转换。支持秒和毫秒，完全免费。",
@@ -211,6 +219,11 @@
       "title": "时间戳转日期（在线）– 免费时间戳转换器",
       "subtitle": "输入 Unix 时间戳，即时查看对应的日期和时间。支持秒和毫秒格式，完全私密。",
       "openHint": "在首页打开时间戳转换工具，立即开始转换。"
+    },
+    "millisecondsToDate": {
+      "title": "毫秒转时间（在线）– 免费毫秒时间戳转换器",
+      "subtitle": "输入 13 位毫秒时间戳，即时转换为可读日期；也支持日期转毫秒。自动识别秒与毫秒，完全私密。",
+      "openHint": "在首页打开转换工具，立即把毫秒转换为日期。"
     },
     "timezoneConverter": {
       "title": "时区转换器（在线）– 免费时区转换工具",

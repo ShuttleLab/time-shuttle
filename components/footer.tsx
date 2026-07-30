@@ -4,6 +4,19 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 
 const CURRENT_HOST = "time.shuttlelab.org";
+
+// Site-wide internal links to the SEO landing pages. Without these the pages are
+// orphans reachable only via sitemap.xml, which is why they never ranked.
+// Locale-aware Link maps these to /zh/tools/* on the Chinese side.
+const TOOL_PAGES: { href: string; key: string }[] = [
+  { href: "/tools/unix-timestamp-converter", key: "unixTimestampConverter" },
+  { href: "/tools/timestamp-to-date", key: "timestampToDate" },
+  { href: "/tools/milliseconds-to-date", key: "millisecondsToDate" },
+  { href: "/tools/timezone-converter", key: "timezoneConverter" },
+  { href: "/tools/current-unix-timestamp", key: "currentUnixTimestamp" },
+  { href: "/tools/time-unit-converter", key: "timeUnitConverter" },
+];
+
 const SIBLING_SITES: { name: string; host: string; featured?: boolean }[] = [
   { name: "PPT", host: "ppt.shuttlelab.org", featured: true },
   { name: "Note", host: "note.shuttlelab.org", featured: true },
@@ -47,6 +60,20 @@ export default function Footer() {
             <span className="text-muted-foreground/30">|</span>
             <a href="https://github.com/ShuttleLab" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">{t("common.feedback")}</a>
           </div>
+          <div className="flex flex-col items-center gap-1.5 pt-1">
+            <span className="text-xs uppercase tracking-wider text-muted-foreground/70">{t("common.tools")}</span>
+            <nav className="flex items-center gap-x-2 gap-y-1 flex-wrap justify-center max-w-3xl">
+              {TOOL_PAGES.map((p, idx, arr) => (
+                <span key={p.href} className="flex items-center gap-x-2">
+                  <Link href={p.href} className="hover:text-foreground transition-colors">
+                    {t(`toolPages.nav.${p.key}`)}
+                  </Link>
+                  {idx < arr.length - 1 && <span className="text-muted-foreground/30">·</span>}
+                </span>
+              ))}
+            </nav>
+          </div>
+
           <div className="flex flex-col items-center gap-1.5 pt-1">
             <span className="text-xs uppercase tracking-wider text-muted-foreground/70">{t("common.alsoFrom")}</span>
             <div className="flex items-center gap-x-2 gap-y-1 flex-wrap justify-center max-w-3xl">

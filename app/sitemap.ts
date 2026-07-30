@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const toolPaths = [
     "/tools/unix-timestamp-converter",
     "/tools/timestamp-to-date",
+    "/tools/milliseconds-to-date",
     "/tools/timezone-converter",
     "/tools/current-unix-timestamp",
     "/tools/time-unit-converter",

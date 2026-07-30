@@ -202,6 +202,14 @@
   "toolPages": {
     "openTool": "Open Tool",
     "fullGuide": "View full English guide",
+    "nav": {
+      "unixTimestampConverter": "Unix Timestamp Converter",
+      "timestampToDate": "Timestamp to Date",
+      "millisecondsToDate": "Milliseconds to Date",
+      "timezoneConverter": "Timezone Converter",
+      "currentUnixTimestamp": "Current Timestamp",
+      "timeUnitConverter": "Time Unit Converter"
+    },
     "unixTimestampConverter": {
       "title": "Unix Timestamp Converter Online – Free Epoch Tool",
       "subtitle": "Convert Unix timestamps to human-readable dates and back instantly in your browser. Supports seconds and milliseconds, completely free.",
@@ -211,6 +219,11 @@
       "title": "Timestamp to Date Converter Online – Free Tool",
       "subtitle": "Enter a Unix timestamp to instantly see the corresponding date and time. Supports seconds and milliseconds formats, completely private.",
       "openHint": "Open the timestamp converter on the home page and start converting instantly."
+    },
+    "millisecondsToDate": {
+      "title": "Milliseconds to Date Converter Online – Free Millis Tool",
+      "subtitle": "Paste a 13-digit millisecond timestamp to get a readable date, or convert a date back to milliseconds. Auto-detects seconds vs milliseconds, completely private.",
+      "openHint": "Open the converter on the home page and convert milliseconds to a date instantly."
     },
     "timezoneConverter": {
       "title": "Timezone Converter Online – Free Time Conversion Tool",
