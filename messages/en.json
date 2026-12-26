@@ -37,8 +37,8 @@
     "statusPromoDesc": "Uptime monitoring & alerts"
   },
   "home": {
-    "title": "Time Shuttle — Free Online Timestamp & Date Converter",
-    "subtitle": "Convert Unix timestamps, dates, and time zones instantly in your browser. 100% private, no uploads, no registration.",
+    "title": "Unix Timestamp Converter — Convert Time & Timestamp Online",
+    "subtitle": "Convert Unix timestamps to dates and back, convert time zones, and calculate time units instantly in your browser. 100% private, no uploads, no signup.",
     "privacyBadge": "Your data never leaves your device",
     "featuresHeading": "Why Time Shuttle",
     "feature1Title": "Bidirectional Conversion",
@@ -64,7 +64,8 @@
     "step3Desc": "Copy any result with one click, or use the timezone converter to see the time in a different zone",
     "whyTitle": "The Complete Timestamp Toolkit for Developers",
     "whyP1": "Unix timestamps are the universal language of computing. From database records and API responses to log files and cache headers, timestamps are everywhere. But converting between Unix time and human-readable dates, handling timezone differences, and calculating relative time intervals are tasks developers face daily. Time Shuttle brings all these capabilities together in a single, fast, privacy-focused interface.",
-    "whyP2": "Unlike other online timestamp tools that send your data to remote servers, Time Shuttle performs every conversion entirely in your browser using native JavaScript Date and Intl APIs. Your data — whether it's API timestamps, database records, or log entries — never leaves your device. Support for all IANA timezones, automatic seconds/milliseconds detection, batch conversion, time-unit conversion from years down to yoctoseconds, and real-time 'now' display make it the fastest way to handle time-related tasks."
+    "whyP2": "Unlike other online timestamp tools that send your data to remote servers, Time Shuttle performs every conversion entirely in your browser using native JavaScript Date and Intl APIs. Your data — whether it's API timestamps, database records, or log entries — never leaves your device. Support for all IANA timezones, automatic seconds/milliseconds detection, batch conversion, time-unit conversion from years down to yoctoseconds, and real-time 'now' display make it the fastest way to handle time-related tasks.",
+    "h1": "Unix Timestamp & Date Converter"
   },
   "tools": {
     "convert": "Convert",

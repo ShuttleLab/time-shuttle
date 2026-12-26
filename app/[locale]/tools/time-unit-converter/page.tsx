@@ -30,21 +30,21 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     };
   }
   return {
-    title: "Time Unit Converter Online – Seconds, Milliseconds & More",
-    description: "Convert between any time units instantly in your browser — years, days, hours, minutes, seconds, milliseconds, microseconds, nanoseconds, all the way to yoctoseconds. Free and private.",
+    title: "Time Unit Converter — Seconds, Milliseconds, Nanoseconds & More",
+    description: "Convert seconds to milliseconds, nanoseconds to seconds, days to hours and more instantly in your browser — years down to yoctoseconds. Free and private.",
     alternates: {
       canonical: "/tools/time-unit-converter",
       languages: { en: "/tools/time-unit-converter", zh: "/zh/tools/time-unit-converter", "x-default": "/tools/time-unit-converter" },
     },
     openGraph: {
-      title: "Time Unit Converter Online – Seconds, Milliseconds & More",
+      title: "Time Unit Converter — Seconds, Milliseconds, Nanoseconds & More",
       description: "Convert between any time units instantly in your browser — years down to yoctoseconds. Free and private.",
       siteName: "Time Shuttle",
       type: "website",
       locale: "en_US",
       alternateLocale: ["zh_CN"],
     },
-    twitter: { card: "summary_large_image", title: "Time Unit Converter Online – Seconds, Milliseconds & More", description: "Convert between any time units instantly in your browser — years down to yoctoseconds." },
+    twitter: { card: "summary_large_image", title: "Time Unit Converter — Seconds, Milliseconds, Nanoseconds & More", description: "Convert between any time units instantly in your browser — years down to yoctoseconds." },
   };
 }
 
@@ -120,12 +120,12 @@ export default async function TimeUnitConverterPage({ params }: Props) {
   const techArticleSchema = {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    headline: "Time Unit Converter Online – Seconds, Milliseconds & More",
+    headline: "Time Unit Converter — Seconds, Milliseconds, Nanoseconds & More",
     description: "A guide to converting between time units — from years and days to milliseconds, nanoseconds, and yoctoseconds — including the conversion factors and how SI sub-second units work.",
     author: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL },
     publisher: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL },
     datePublished: "2026-06-25",
-    dateModified: "2026-06-25",
+    dateModified: "2026-12-26",
     url: `${BASE_URL}/tools/time-unit-converter`,
     about: { "@type": "Thing", name: "Time Unit Conversion" },
   };
@@ -138,7 +138,7 @@ export default async function TimeUnitConverterPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(techArticleSchema) }} />
 
       <div className="max-w-3xl mx-auto px-4 py-16">
-        <h1 className="text-3xl font-bold tracking-tight mb-4">Time Unit Converter Online – Free &amp; Private</h1>
+        <h1 className="text-3xl font-bold tracking-tight mb-4">Time Unit Converter — Seconds, Milliseconds, Nanoseconds &amp; More</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Convert any value between time units — years, days, hours, minutes, and seconds, all the way down to milliseconds, nanoseconds, and yoctoseconds. Time Shuttle runs entirely in your browser, so your data stays private and never touches a server.
         </p>
@@ -190,6 +190,10 @@ export default async function TimeUnitConverterPage({ params }: Props) {
           <p className="mb-4"><strong>1 hour</strong> = 60 minutes = 3,600 seconds = 3,600,000 milliseconds.</p>
           <p className="mb-4"><strong>1 second</strong> = 1,000 ms = 1,000,000 µs = 1,000,000,000 ns.</p>
           <p className="mb-4"><strong>1 year</strong> (365.25 days) = 31,557,600 seconds ≈ 3.156 × 10¹⁶ nanoseconds.</p>
+          <p className="mb-4"><strong>0.08 seconds</strong> = 80 milliseconds = 80,000 microseconds.</p>
+          <p className="mb-4"><strong>0.5 seconds</strong> = 500 milliseconds; <strong>0.1 seconds</strong> = 100 milliseconds.</p>
+          <p className="mb-4"><strong>1 millisecond</strong> = 0.001 seconds = 1,000 microseconds; <strong>1 microsecond</strong> = 0.001 milliseconds = 1,000 nanoseconds.</p>
+          <p className="mb-4"><strong>1 minute</strong> = 60 seconds = 60,000 milliseconds; <strong>1 week</strong> = 604,800 seconds = 604,800,000 milliseconds.</p>
         </section>
 
         <section className="mb-10">

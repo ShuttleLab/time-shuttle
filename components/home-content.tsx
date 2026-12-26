@@ -175,7 +175,7 @@ export function HomeContent() {
   return (
     <div>
       <section className="max-w-3xl mx-auto px-4 pt-10 pb-5 text-center">
-        <h1 className="text-4xl sm:text-5xl font-bold mb-4 tracking-tight">Time Shuttle</h1>
+        <h1 className="text-4xl sm:text-5xl font-bold mb-4 tracking-tight">{t("h1")}</h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-5 leading-relaxed">{t("subtitle")}</p>
         <div className="inline-flex items-center gap-1.5 bg-primary/10 text-primary px-4 py-1.5 rounded-full text-sm font-medium">
           <Shield className="size-4" />

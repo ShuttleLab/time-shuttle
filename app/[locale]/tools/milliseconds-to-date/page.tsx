@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     };
   }
   return {
-    title: "Milliseconds to Date Converter Online – Free Millis Tool",
-    description: "Convert milliseconds to a date online, or a date to milliseconds. Free millisecond timestamp converter that auto-detects 10-digit seconds vs 13-digit millis — runs entirely in your browser.",
+    title: "Milliseconds to Date Converter — Millis to Date & Date to ms",
+    description: "Convert milliseconds to a date online, or a date to milliseconds. Paste a 10- or 13-digit timestamp and Time Shuttle auto-detects seconds vs millis. Free and private.",
     alternates: { canonical: "/tools/milliseconds-to-date", languages: { en: "/tools/milliseconds-to-date", zh: "/zh/tools/milliseconds-to-date", "x-default": "/tools/milliseconds-to-date" } },
-    openGraph: { title: "Milliseconds to Date Converter Online – Free Millis Tool", description: "Convert milliseconds to a date online, or a date to milliseconds. Free millisecond time converter, runs entirely in your browser.", siteName: "Time Shuttle", type: "website", locale: "en_US", alternateLocale: ["zh_CN"] },
-    twitter: { card: "summary_large_image", title: "Milliseconds to Date Converter Online – Free Millis Tool", description: "Convert milliseconds to a date online, or a date to milliseconds — free and fully private." },
+    openGraph: { title: "Milliseconds to Date Converter — Millis to Date & Date to ms", description: "Convert milliseconds to a date online, or a date to milliseconds. Auto-detects 10-digit seconds vs 13-digit millis. Free and private.", siteName: "Time Shuttle", type: "website", locale: "en_US", alternateLocale: ["zh_CN"] },
+    twitter: { card: "summary_large_image", title: "Milliseconds to Date Converter — Millis to Date & Date to ms", description: "Convert milliseconds to a date online, or a date to milliseconds — free and private." },
   };
 }
 
@@ -63,7 +63,7 @@ export default async function MillisecondsToDatePage({ params }: Props) {
     { "@type": "Question", name: "Do milliseconds lose precision in JavaScript?", acceptedAnswer: { "@type": "Answer", text: "No. Millisecond timestamps stay well inside Number.MAX_SAFE_INTEGER, which covers roughly 285,000 years of milliseconds. Only microsecond or nanosecond values need BigInt." } },
     { "@type": "Question", name: "Is this millisecond converter free and private?", acceptedAnswer: { "@type": "Answer", text: "Yes. It is completely free with no signup, and every conversion runs locally in your browser using native JavaScript Date and Intl APIs. Nothing is sent to any server." } },
   ] };
-  const techArticleSchema = { "@context": "https://schema.org", "@type": "TechArticle", headline: "Milliseconds to Date Converter Online – Free Millis Tool", description: "A guide to converting millisecond Unix timestamps to dates and back, covering 10-digit vs 13-digit detection, the seconds/milliseconds mix-up bug, and millisecond timestamps in every major language.", author: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL }, publisher: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL }, datePublished: "2026-07-30", dateModified: "2026-07-30", url: `${BASE_URL}/tools/milliseconds-to-date`, about: { "@type": "Thing", name: "Millisecond Timestamp Conversion" } };
+  const techArticleSchema = { "@context": "https://schema.org", "@type": "TechArticle", headline: "Milliseconds to Date Converter — Millis to Date & Date to ms", description: "A guide to converting millisecond Unix timestamps to dates and back, covering 10-digit vs 13-digit detection, the seconds/milliseconds mix-up bug, and millisecond timestamps in every major language.", author: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL }, publisher: { "@type": "Organization", name: "Time Shuttle", url: BASE_URL }, datePublished: "2026-07-30", dateModified: "2026-12-26", url: `${BASE_URL}/tools/milliseconds-to-date`, about: { "@type": "Thing", name: "Millisecond Timestamp Conversion" } };
 
   const snippets: { lang: string; toMillis: string; fromMillis: string }[] = [
     { lang: "JavaScript", toMillis: "Date.now()", fromMillis: "new Date(ms).toISOString()" },
@@ -84,7 +84,7 @@ export default async function MillisecondsToDatePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(techArticleSchema) }} />
       <div className="max-w-3xl mx-auto px-4 py-16">
-        <h1 className="text-3xl font-bold tracking-tight mb-4">Milliseconds to Date Converter Online</h1>
+        <h1 className="text-3xl font-bold tracking-tight mb-4">Milliseconds to Date Converter — Millis to Date &amp; Date to ms</h1>
         <p className="text-lg text-muted-foreground mb-4">Paste a millisecond timestamp to get a readable date, or enter a date to get milliseconds. Time Shuttle auto-detects whether your value is in seconds or milliseconds, keeps the sub-second part intact, and runs entirely in your browser — nothing is uploaded.</p>
         <p className="text-muted-foreground mb-8">You will also see this called <strong>millis to date</strong> — &quot;millis&quot; is the everyday shorthand in Java (<code className="text-sm">System.currentTimeMillis()</code>), in log output, and in Elasticsearch&apos;s <code className="text-sm">epoch_millis</code> format. It means exactly the same thing as milliseconds, and the same field below handles it.</p>
 
